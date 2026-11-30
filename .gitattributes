@@ -1,0 +1,11 @@
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/AGENTS.md export-ignore
+/docs export-ignore
+/integration export-ignore
+/tools export-ignore
+/dist export-ignore
+__pycache__ export-ignore
+.pytest_cache export-ignore
+*.py[co] export-ignore

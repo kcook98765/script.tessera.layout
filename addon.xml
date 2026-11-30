@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="script.tessera.layout" name="Tessera Home" version="0.8.5" provider-name="Tessera contributors">
+<addon id="script.tessera.layout" name="Tessera Home" version="0.8.6" provider-name="Tessera contributors">
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -21,7 +21,7 @@
 Build and edit Tessera home pages with a directional remote. Move and resize tiles, carry them between pages, or add supported Kodi library items directly from their context menus.</description>
         <platform>all</platform>
         <license>GPL-2.0-only for code; CC BY-SA 4.0 for brand artwork</license>
-        <source>https://github.com/kcook98765/skin.tessera</source>
+        <source>https://github.com/kcook98765/script.tessera.layout</source>
         <website>https://github.com/kcook98765/skin.tessera</website>
         <assets>
             <icon>resources/branding/icon.png</icon>
