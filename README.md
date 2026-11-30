@@ -1,11 +1,22 @@
 # Tessera Home companion
 
-Tessera Home is the native WindowXML launcher used by `skin.tessera` on Kodi Omega. From the Tessera skin, go to Home. From a compatible Estuary-derived skin, open Tessera Home from Program add-ons. **Add to Tessera** in the library requires the Tessera skin and the legacy **Mosaic Home** companion (`script.mosaic.layout`) disabled. Mosaic was Tessera's internal working name before public release.
+Your media, your mosaic
 
-Left or Right at the edge of a page enters the adjacent page. The header shows the page name and number. A page with no selectable tile has a **Page navigation** control. Reduce motion turns off tile and page slides.
+Tessera Home lets you build and edit the Tessera skin’s tile-based home screen with a directional remote. Open **Home**, then press Up from the top row and select **Edit Home** to move or resize tiles, add library shortcuts, and manage pages.
 
-Press Up from the top row and select **Edit Home**. Select picks up a tile. Arrows move it one cell or swap it with a compatible neighbor. A blocked horizontal move tries a free rectangle on the neighboring page’s entry edge. Select saves the whole preview; Back restores the original page and placements. An occupied entry edge or a duplicate shortcut leaves the held tile in place.
+## Install on Kodi
 
-Use **Tile…** to add shortcuts, widgets, movies, TV shows, episodes, actors, directors, clocks, headings and colors. Content, appearance and Select action can be changed separately. **Canvas…** offers blank and sample pages, naming, reordering, removal, page backgrounds, default tile appearance, arrangement, presets and wrapping. The canvas supports one to eight pages.
+Use the matching **0.8.6** companion and skin. Download both ZIPs and use Kodi’s **Add-ons → Install from zip file** in this order:
 
-Tessera saves to `special://profile/addon_data/script.tessera.layout/canvas-v5.json`. It can read previous canvas and layout formats from its own add-on data directory; with no saved layout it opens the factory grid. Opening and browsing never overwrite the legacy files. To copy a layout from the legacy add-on data directory in the active Kodi profile, use **Edit Home → Canvas → Import Mosaic layout**. Library artwork and runtime media IDs stay in memory. The companion needs no Kodi Lab service or pip dependencies.
+1. [Tessera Home companion ZIP](https://github.com/kcook98765/script.tessera.layout/archive/refs/heads/main.zip)
+2. [Tessera skin ZIP](https://github.com/kcook98765/skin.tessera/archive/refs/heads/main.zip)
+
+**Kodi 21 (Omega)** is the runtime target. **Kodi 22 (Piers)** has static checks only; runtime compatibility has not been verified.
+
+The [Tessera skin repository](https://github.com/kcook98765/skin.tessera) is the starting point for installation and everyday use. Both main branches carry development builds.
+
+## Importing a legacy Mosaic layout
+
+Disable the old **Mosaic Home** add-on to use **Add to Tessera** in the library. To copy a Mosaic layout in the current Kodi profile, use **Edit Home → Canvas → Import Mosaic layout** before saving a new Tessera layout. Import leaves the original Mosaic layout in place and won’t replace existing Tessera settings or layouts. Upgrades from earlier Tessera versions can read their existing layouts.
+
+For help or bug reports, use the [Tessera skin issue tracker](https://github.com/kcook98765/skin.tessera/issues). See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md) for licensing and artwork attribution.
