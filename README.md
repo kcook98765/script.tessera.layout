@@ -1,10 +1,16 @@
 # Tessera Skin Companion
 
-**Tessera Skin Companion** (`script.tessera.layout`) provides the layout engine and tile editor for [Tessera Skin](https://github.com/kcook98765/skin.tessera). Kodi currently displays the companion as **Tessera Home**. For an independent canvas that keeps your selected skin, use [Tessera Home (`script.tessera.home`)](https://github.com/kcook98765/script.tessera.home).
+**Maintenance status: No longer maintained**
 
-## Install and use
+This add-on was developed as the layout and editing companion for the original Tessera skin. At this time, neither the original skin nor this companion is actively maintained.
 
-Kodi automatically installs this companion when you install Tessera Skin from **kcook-lab-repo** on Kodi 21 Omega. The published skin and companion are **0.8.7 ALPHA**, qualified together on managed Linux Kodi 21.3. The [Tessera Skin installation guide](https://github.com/kcook98765/skin.tessera#install-on-kodi-21-omega) covers the repository and the version-pinned manual install ZIPs. Both the skin and its companion run in Kodi without development tools or AI services.
+Active development has moved to [Tessera Hub](https://github.com/kcook98765/script.tessera.home), which operates independently and does not require this companion.
+
+The companion's add-on ID is `script.tessera.layout`. The historical 0.8.7 pair qualified together on managed Linux Kodi 21.3 displays this companion as **Tessera Home** in Kodi. [Retirement decision](https://github.com/kcook98765/script.tessera.home/issues/16)
+
+## Historical releases and usage
+
+The [0.8.7 ALPHA release](https://github.com/kcook98765/kcook-lab-repo/releases/tag/tessera-omega-0.8.7-alpha) retains the version-pinned manual installation ZIPs. For historical instructions, see the [Tessera skin repository](https://github.com/kcook98765/skin.tessera#historical-manual-installation-on-kodi-21-omega).
 
 With Tessera selected as your skin, open **Home**, press Up from the top row and select **Edit Home** to move or resize tiles, add library shortcuts and manage pages.
 
@@ -12,6 +18,6 @@ With Tessera selected as your skin, open **Home**, press Up from the top row and
 
 Mosaic was Tessera's earlier working name. To copy a layout in the current Kodi profile, use **Edit Home → Canvas → Import Mosaic layout** before saving a new Tessera layout. Import preserves the original Mosaic layout and refuses to overwrite existing Tessera settings or layouts. Disable the old **Mosaic Home** companion (`script.mosaic.layout`) to use **Add to Tessera** in supported library windows. [Migration guide](https://github.com/kcook98765/skin.tessera/blob/main/docs/TESSERA-MIGRATION.md)
 
-## Source and support
+## Historical source and licenses
 
-The `main` branch is moving development source. See [development and verification](docs/DEVELOPMENT.md) and the [skin/companion compatibility contract](docs/COMPATIBILITY.md). Report problems in the [Tessera Skin issue tracker](https://github.com/kcook98765/skin.tessera/issues). See [LICENSE](LICENSE) and [NOTICE](NOTICE.md) for licensing and artwork attribution.
+See [development and verification](docs/DEVELOPMENT.md) and the [skin/companion compatibility contract](docs/COMPATIBILITY.md) for the original project documentation. See [LICENSE](LICENSE) and [NOTICE](NOTICE.md) for licensing and artwork attribution.
