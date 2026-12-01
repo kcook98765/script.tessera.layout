@@ -1,6 +1,6 @@
 # Companion and skin compatibility
 
-Tessera Home `script.tessera.layout` and `skin.tessera` form the **0.8.7 ALPHA** pair for **Kodi 21 (Omega)** only. Paired verification requires both manifest versions and the skin’s required companion import to match. The companion uses Kodi’s embedded Python and WindowXML APIs. Python and Pillow used for development checks are separate from the Kodi runtime; static checks on Kodi 22 (Piers) do not qualify it for runtime use.
+Tessera Skin Companion (`script.tessera.layout`, displayed in Kodi as **Tessera Home**) and Tessera Skin (`skin.tessera`) form the **0.8.7 ALPHA** pair for **Kodi 21 (Omega)** only. Paired verification requires both manifest versions and the skin’s required companion import to match. The companion uses Kodi’s embedded Python and WindowXML APIs. Python and Pillow used for development checks are separate from the Kodi runtime; static checks on Kodi 22 (Piers) do not qualify it for runtime use.
 
 ## Invocation and library context
 

@@ -26,7 +26,7 @@ On the public companion repository, **Paired check** tests each pull request’s
 
 ## Coordinating future versions
 
-Keep the 0.8.6 baseline frozen. The initial public ALPHA pair uses 0.8.7. Candidate tags identify the source pair under test; the public ALPHA is distributed through the Kodi 21 (Omega) catalog of **kcook-lab-repo** after qualification. Both `main` branches are development sources.
+Keep the 0.8.6 baseline frozen. The initial public ALPHA pair uses 0.8.7. Candidate tags identify the reviewed source pair. The public ALPHA is available in the Kodi 21 Omega catalog and as [version-pinned release ZIPs](https://github.com/kcook98765/kcook-lab-repo/releases/tag/tessera-omega-0.8.7-alpha). Both `main` branches are development sources.
 
 For future pairs, update both add-on manifests and the skin’s required `script.tessera.layout` import to the same version, then update the installation docs. If changing the [compatibility contract](COMPATIBILITY.md), update the invoking XML and companion code together and exercise the contract in the paired suite. Run both repository checks, the paired check against the exact candidate refs, and Kodi Omega runtime verification before qualifying a new pair. Static checks are not a Kodi runtime test.
 
